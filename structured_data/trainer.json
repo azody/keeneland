@@ -1,0 +1,697 @@
+{
+  "source_url": "https://www.keeneland.com/stats/jockstats.php",
+  "performance_record_as_of": "2026-04-10",
+  "description": "Jockey/trainer statistics at Keeneland from Keeneland.com (meet/cumulative window as published on source page).",
+  "trainers": [
+    {
+      "name": "Cox, Brad",
+      "summary": {
+        "starts": 12,
+        "first": 4,
+        "second": 4,
+        "third": 2,
+        "win_pct": 33,
+        "in_the_money_pct": 83,
+        "main_course": {
+          "starts": 8,
+          "wins": 3,
+          "win_pct": 38
+        },
+        "turf_course": {
+          "starts": 4,
+          "wins": 1,
+          "win_pct": 25
+        },
+        "favorites": {
+          "starts": 7,
+          "wins": 3,
+          "win_pct": 43
+        },
+        "avg_win_payoff": "$5.40"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 8,
+          "wins": 2,
+          "win_pct": 25
+        },
+        "maiden_claiming": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "allowance": {
+          "starts": 5,
+          "wins": 1,
+          "win_pct": 20
+        },
+        "stakes": {
+          "starts": 4,
+          "wins": 3,
+          "win_pct": 75
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 8,
+          "wins": 2,
+          "win_pct": 25
+        },
+        "sprints": {
+          "starts": 4,
+          "wins": 2,
+          "win_pct": 50
+        }
+      }
+    },
+    {
+      "name": "Mott, William",
+      "summary": {
+        "starts": 14,
+        "first": 4,
+        "second": 2,
+        "third": 1,
+        "win_pct": 29,
+        "in_the_money_pct": 50,
+        "main_course": {
+          "starts": 8,
+          "wins": 4,
+          "win_pct": 50
+        },
+        "turf_course": {
+          "starts": 6,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "favorites": {
+          "starts": 3,
+          "wins": 2,
+          "win_pct": 67
+        },
+        "avg_win_payoff": "$7.90"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 6,
+          "wins": 3,
+          "win_pct": 50
+        },
+        "maiden_claiming": {
+          "starts": 3,
+          "wins": 3,
+          "win_pct": 100
+        },
+        "allowance": {
+          "starts": 7,
+          "wins": 1,
+          "win_pct": 14
+        },
+        "stakes": {
+          "starts": 4,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 8,
+          "wins": 2,
+          "win_pct": 25
+        },
+        "sprints": {
+          "starts": 6,
+          "wins": 2,
+          "win_pct": 33
+        }
+      }
+    },
+    {
+      "name": "Ward, Wesley",
+      "summary": {
+        "starts": 10,
+        "first": 4,
+        "second": 1,
+        "third": 0,
+        "win_pct": 40,
+        "in_the_money_pct": 50,
+        "main_course": {
+          "starts": 6,
+          "wins": 4,
+          "win_pct": 67
+        },
+        "turf_course": {
+          "starts": 4,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "favorites": {
+          "starts": 5,
+          "wins": 4,
+          "win_pct": 80
+        },
+        "avg_win_payoff": "$3.50"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 3,
+          "wins": 3,
+          "win_pct": 100
+        },
+        "three_year_olds": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "maiden_claiming": {
+          "starts": 4,
+          "wins": 3,
+          "win_pct": 75
+        },
+        "allowance": {
+          "starts": 4,
+          "wins": 1,
+          "win_pct": 25
+        },
+        "stakes": {
+          "starts": 2,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "sprints": {
+          "starts": 8,
+          "wins": 3,
+          "win_pct": 38
+        }
+      }
+    },
+    {
+      "name": "Arnold II, George",
+      "summary": {
+        "starts": 10,
+        "first": 4,
+        "second": 0,
+        "third": 2,
+        "win_pct": 40,
+        "in_the_money_pct": 60,
+        "main_course": {
+          "starts": 1,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "turf_course": {
+          "starts": 9,
+          "wins": 4,
+          "win_pct": 44
+        },
+        "favorites": {
+          "starts": 1,
+          "wins": 1,
+          "win_pct": 100
+        },
+        "avg_win_payoff": "$10.40"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 4,
+          "wins": 1,
+          "win_pct": 25
+        },
+        "maiden_claiming": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "allowance": {
+          "starts": 5,
+          "wins": 3,
+          "win_pct": 60
+        },
+        "stakes": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 8,
+          "wins": 3,
+          "win_pct": 38
+        },
+        "sprints": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        }
+      }
+    },
+    {
+      "name": "Lynch, Brian",
+      "summary": {
+        "starts": 9,
+        "first": 3,
+        "second": 0,
+        "third": 0,
+        "win_pct": 33,
+        "in_the_money_pct": 33,
+        "main_course": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "turf_course": {
+          "starts": 7,
+          "wins": 2,
+          "win_pct": 29
+        },
+        "favorites": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "avg_win_payoff": "$21.70"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 7,
+          "wins": 3,
+          "win_pct": 43
+        },
+        "maiden_claiming": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        },
+        "allowance": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        },
+        "stakes": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 6,
+          "wins": 2,
+          "win_pct": 33
+        },
+        "sprints": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        }
+      }
+    },
+    {
+      "name": "DeVaux, Cherie",
+      "summary": {
+        "starts": 12,
+        "first": 2,
+        "second": 1,
+        "third": 0,
+        "win_pct": 17,
+        "in_the_money_pct": 25,
+        "main_course": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "turf_course": {
+          "starts": 9,
+          "wins": 2,
+          "win_pct": 22
+        },
+        "favorites": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "avg_win_payoff": "$10.60"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 9,
+          "wins": 1,
+          "win_pct": 11
+        },
+        "maiden_claiming": {
+          "starts": 5,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "allowance": {
+          "starts": 4,
+          "wins": 1,
+          "win_pct": 25
+        },
+        "stakes": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 10,
+          "wins": 2,
+          "win_pct": 20
+        },
+        "sprints": {
+          "starts": 2,
+          "wins": 0,
+          "win_pct": 0
+        }
+      }
+    },
+    {
+      "name": "Wilkes, Ian",
+      "summary": {
+        "starts": 9,
+        "first": 2,
+        "second": 1,
+        "third": 2,
+        "win_pct": 22,
+        "in_the_money_pct": 56,
+        "main_course": {
+          "starts": 6,
+          "wins": 2,
+          "win_pct": 33
+        },
+        "turf_course": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "favorites": {
+          "starts": 1,
+          "wins": 1,
+          "win_pct": 100
+        },
+        "avg_win_payoff": "$6.50"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 7,
+          "wins": 2,
+          "win_pct": 29
+        },
+        "maiden_claiming": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "allowance": {
+          "starts": 4,
+          "wins": 1,
+          "win_pct": 25
+        },
+        "stakes": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "sprints": {
+          "starts": 6,
+          "wins": 2,
+          "win_pct": 33
+        }
+      }
+    },
+    {
+      "name": "Colebrook, Ben",
+      "summary": {
+        "starts": 6,
+        "first": 2,
+        "second": 0,
+        "third": 1,
+        "win_pct": 33,
+        "in_the_money_pct": 50,
+        "main_course": {
+          "starts": 4,
+          "wins": 2,
+          "win_pct": 50
+        },
+        "turf_course": {
+          "starts": 2,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "favorites": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "avg_win_payoff": "$8.10"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 2,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 4,
+          "wins": 2,
+          "win_pct": 50
+        },
+        "maiden_claiming": {
+          "starts": 4,
+          "wins": 1,
+          "win_pct": 25
+        },
+        "allowance": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "stakes": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        },
+        "sprints": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        }
+      }
+    },
+    {
+      "name": "Foster, Eric",
+      "summary": {
+        "starts": 5,
+        "first": 2,
+        "second": 0,
+        "third": 0,
+        "win_pct": 40,
+        "in_the_money_pct": 40,
+        "main_course": {
+          "starts": 4,
+          "wins": 2,
+          "win_pct": 50
+        },
+        "turf_course": {
+          "starts": 1,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "favorites": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "avg_win_payoff": "$92.90"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "maiden_claiming": {
+          "starts": 4,
+          "wins": 2,
+          "win_pct": 50
+        },
+        "allowance": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "stakes": {
+          "starts": 1,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "sprints": {
+          "starts": 5,
+          "wins": 2,
+          "win_pct": 40
+        }
+      }
+    },
+    {
+      "name": "Sharp, Joe",
+      "summary": {
+        "starts": 6,
+        "first": 1,
+        "second": 2,
+        "third": 0,
+        "win_pct": 17,
+        "in_the_money_pct": 50,
+        "main_course": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        },
+        "turf_course": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "favorites": {
+          "starts": 1,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "avg_win_payoff": "$10.40"
+      },
+      "by_category": {
+        "two_year_olds": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "three_year_olds": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        },
+        "maiden_claiming": {
+          "starts": 2,
+          "wins": 1,
+          "win_pct": 50
+        },
+        "allowance": {
+          "starts": 2,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "stakes": {
+          "starts": 2,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "handicap": {
+          "starts": 0,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "routes": {
+          "starts": 3,
+          "wins": 0,
+          "win_pct": 0
+        },
+        "sprints": {
+          "starts": 3,
+          "wins": 1,
+          "win_pct": 33
+        }
+      }
+    }
+  ]
+}
